@@ -9899,6 +9899,56 @@
         "errors": []
       },
       "fatal": null
+    },
+    {
+      "runAtUtc": "2026-12-08T22:00:32.630Z",
+      "engines": {
+        "crypto": {
+          "status": "OK",
+          "cards": 19,
+          "parsed": 19,
+          "added": 13,
+          "errors": [],
+          "warnings": [],
+          "emptyKind": null,
+          "httpStatus": 200,
+          "durationMs": 11528,
+          "forward": null,
+          "trackingStarted": false
+        },
+        "tn": {
+          "status": "OK",
+          "cards": 1178,
+          "parsed": 1178,
+          "added": 0,
+          "errors": [],
+          "warnings": [],
+          "emptyKind": null,
+          "httpStatus": 200,
+          "durationMs": 1053,
+          "forward": {
+            "ready": false,
+            "locked": true,
+            "counts": {
+              "tercatat_sesuai_protokol": 424,
+              "selesai": 380,
+              "menunggu": 44,
+              "terisi": 241,
+              "minggu_berbeda": 9,
+              "diabaikan_mesin_lain": 0,
+              "dilewati_dedupe": 739
+            },
+            "dibuat": "2026-12-08T17:28:10.253Z"
+          },
+          "trackingStarted": false
+        }
+      },
+      "evaluation": {
+        "checked": 201,
+        "changed": 35,
+        "errors": []
+      },
+      "fatal": null
     }
   ]
 }
