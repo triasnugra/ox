@@ -1,56 +1,6 @@
 {
   "runs": [
     {
-      "runAtUtc": "2026-10-18T19:18:36.141Z",
-      "engines": {
-        "crypto": {
-          "status": "OK",
-          "cards": 14,
-          "parsed": 14,
-          "added": 1,
-          "errors": [],
-          "warnings": [],
-          "emptyKind": null,
-          "httpStatus": 200,
-          "durationMs": 9039,
-          "forward": null,
-          "trackingStarted": false
-        },
-        "tn": {
-          "status": "OK",
-          "cards": 107,
-          "parsed": 107,
-          "added": 0,
-          "errors": [],
-          "warnings": [],
-          "emptyKind": null,
-          "httpStatus": 200,
-          "durationMs": 233,
-          "forward": {
-            "ready": false,
-            "locked": true,
-            "counts": {
-              "tercatat_sesuai_protokol": 57,
-              "selesai": 26,
-              "menunggu": 31,
-              "terisi": 26,
-              "minggu_berbeda": 0,
-              "diabaikan_mesin_lain": 0,
-              "dilewati_dedupe": 35
-            },
-            "dibuat": "2026-10-18T17:11:24.099Z"
-          },
-          "trackingStarted": false
-        }
-      },
-      "evaluation": {
-        "checked": 142,
-        "changed": 6,
-        "errors": []
-      },
-      "fatal": null
-    },
-    {
       "runAtUtc": "2026-10-18T21:43:13.720Z",
       "engines": {
         "crypto": {
@@ -9997,6 +9947,62 @@
         "checked": 181,
         "changed": 9,
         "errors": []
+      },
+      "fatal": null
+    },
+    {
+      "runAtUtc": "2026-12-18T04:00:27.786Z",
+      "engines": {
+        "crypto": {
+          "status": "OK",
+          "cards": 37,
+          "parsed": 37,
+          "added": 33,
+          "errors": [],
+          "warnings": [],
+          "emptyKind": null,
+          "httpStatus": 200,
+          "durationMs": 8420,
+          "forward": null,
+          "trackingStarted": false
+        },
+        "tn": {
+          "status": "OK",
+          "cards": 1394,
+          "parsed": 1394,
+          "added": 31,
+          "errors": [],
+          "warnings": [],
+          "emptyKind": null,
+          "httpStatus": 200,
+          "durationMs": 356,
+          "forward": {
+            "ready": false,
+            "locked": true,
+            "counts": {
+              "tercatat_sesuai_protokol": 516,
+              "selesai": 470,
+              "menunggu": 46,
+              "terisi": 285,
+              "minggu_berbeda": 10,
+              "diabaikan_mesin_lain": 0,
+              "dilewati_dedupe": 863
+            },
+            "dibuat": "2026-12-18T03:15:40.545Z"
+          },
+          "trackingStarted": false
+        }
+      },
+      "evaluation": {
+        "checked": 236,
+        "changed": 16,
+        "errors": [
+          "crypto-28938686b084: HTTP 451 dari https://api.binance.com",
+          "crypto-d7a0521e8621: HTTP 451 dari https://api.binance.com",
+          "tn-727d5a41f0fe: HTTP 451 dari https://api.binance.com",
+          "tn-1327c6a3d7c1: HTTP 451 dari https://api.binance.com",
+          "tn-7019b6cd16e5: HTTP 451 dari https://api.binance.com"
+        ]
       },
       "fatal": null
     }
